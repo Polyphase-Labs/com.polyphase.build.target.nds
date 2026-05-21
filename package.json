@@ -1,0 +1,15 @@
+{
+    "name": "com.polyphase.build.target.nds",
+    "author": "Justin Jaro",
+    "description": "",
+    "version": "1.0.0",
+    "native": {
+        "target": "editor",
+        "sourceDir": "Source",
+        "binaryName": "com.polyphase.build.target.nds",
+        "entrySymbol": "PolyphasePlugin_GetDesc",
+        "apiVersion": 3,
+        "resolveMode": "source",
+        "binaries": []
+    }
+}
